@@ -19,6 +19,7 @@ DEFAULT_VIEWS = [
     {"filename": "britania", "name": "BRITANIA", "view_id": "viwRArVDZFEmJEi2z"},
     {"filename": "big-ben", "name": "BIG BEN", "view_id": "viwgZv9Nl26V4Mxfd"},
     {"filename": "wwlc", "name": "WWLC", "view_id": "viwxNiRHMNo6HhG3L"},
+    {"filename": "elec", "name": "ELEC", "view_id": "viwMUmgJOinvBV5pg"},
     {"filename": "els", "name": "ELS", "view_id": "viwQOvDD7YuVrJtaL"},
     {
         "filename": "sheffiled-academy",
